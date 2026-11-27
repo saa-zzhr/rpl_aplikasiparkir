@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <!-- Koneksi database Laragon (MySQL) -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/parkir_db</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password"></property>
+
+        <!-- Dialect MySQL 8 -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+
+        <!-- Tampilkan query SQL di konsol (ubah ke true kalau mau melihatnya) -->
+        <property name="hibernate.show_sql">false</property>
+
+        <!-- Class model yang dipetakan ke tabel parkir -->
+        <mapping class="com.mycompany.parkir.model.DataParkir"/>
+    </session-factory>
+</hibernate-configuration>
